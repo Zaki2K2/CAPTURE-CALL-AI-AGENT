@@ -1,0 +1,17 @@
+{
+  "event": "invitee.canceled",
+  "payload": {
+    "uri": "https://api.calendly.com/invitees/demo-invitee-001",
+    "name": "John Smith",
+    "email": "john.smith@example.com",
+    "tracking": {
+      "utm_content": "REPLACE_WITH_CALL_ID_FROM_VAPI_RESPONSE",
+      "utm_source": "6a214a831bc4a45c991ba6ef"
+    },
+    "scheduled_event": {
+      "uri": "https://api.calendly.com/scheduled_events/demo-event-001",
+      "name": "Leak Repair",
+      "start_time": "2026-06-05T15:00:00.000Z"
+    }
+  }
+}

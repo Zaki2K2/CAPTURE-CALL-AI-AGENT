@@ -1,0 +1,26 @@
+{
+  "call": {
+    "id": "vapi-demo-emergency-001",
+    "metadata": {
+      "businessId": "6a214a831bc4a45c991ba6ef"
+    },
+    "customer": {
+      "name": "Sarah",
+      "number": "+15550001111"
+    }
+  },
+  "analysis": {
+    "summary": "Pipe burst and basement flooding at 91 Oak Street.",
+    "structuredData": {
+      "callerName": "Sarah",
+      "callerPhone": "+15550001111",
+      "serviceType": "Leak Repair",
+      "intent": "emergency",
+      "urgency": "emergency",
+      "location": "91 Oak Street",
+      "preferredTime": "Immediate"
+    }
+  },
+  "transcript": "Caller said a pipe burst and the basement is flooding with water everywhere.",
+  "recordingUrl": "https://example.com/recordings/vapi-demo-emergency-001.mp3"
+}

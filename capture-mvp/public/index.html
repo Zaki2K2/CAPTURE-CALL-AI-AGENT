@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CAPTURE MVP Console</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">C</div>
+        <div>
+          <h1>CAPTURE</h1>
+          <p>AI receptionist operations console</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="healthBadge" class="status-badge">Checking</span>
+        <button id="refreshBtn" class="button primary" type="button">Refresh</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="metrics" aria-label="Dashboard summary">
+        <article class="metric">
+          <span>Total Calls</span>
+          <strong id="metricTotalCalls">0</strong>
+        </article>
+        <article class="metric">
+          <span>Leads</span>
+          <strong id="metricLeads">0</strong>
+        </article>
+        <article class="metric">
+          <span>Links Sent</span>
+          <strong id="metricLinks">0</strong>
+        </article>
+        <article class="metric">
+          <span>Bookings</span>
+          <strong id="metricBookings">0</strong>
+        </article>
+        <article class="metric">
+          <span>Emergencies</span>
+          <strong id="metricEmergencies">0</strong>
+        </article>
+        <article class="metric">
+          <span>Canceled</span>
+          <strong id="metricCanceled">0</strong>
+        </article>
+      </section>
+
+      <section class="workbench">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2>Business</h2>
+              <p id="businessCount">0 records</p>
+            </div>
+          </div>
+          <select id="businessSelect" class="input"></select>
+          <div id="businessDetails" class="details"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2>Webhook Test</h2>
+              <p id="lastWebhookStatus">Ready</p>
+            </div>
+          </div>
+          <div class="button-grid">
+            <button id="normalCallBtn" class="button" type="button">Normal Call</button>
+            <button id="emergencyCallBtn" class="button danger" type="button">Emergency Call</button>
+            <button id="bookCallBtn" class="button" type="button">Book Latest</button>
+            <button id="cancelBookingBtn" class="button" type="button">Cancel Latest</button>
+          </div>
+          <label class="field-label" for="payloadEditor">Payload</label>
+          <textarea id="payloadEditor" class="payload-editor" spellcheck="false"></textarea>
+          <pre id="responseViewer" class="response-viewer">{}</pre>
+        </div>
+      </section>
+
+      <section class="panel table-panel">
+        <div class="panel-header">
+          <div>
+            <h2>Calls</h2>
+            <p id="callCount">0 records</p>
+          </div>
+          <button id="loadCallsBtn" class="button" type="button">Load Calls</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Caller</th>
+                <th>Phone</th>
+                <th>Service</th>
+                <th>Intent</th>
+                <th>Urgency</th>
+                <th>Booking</th>
+                <th>Created</th>
+              </tr>
+            </thead>
+            <tbody id="callsTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

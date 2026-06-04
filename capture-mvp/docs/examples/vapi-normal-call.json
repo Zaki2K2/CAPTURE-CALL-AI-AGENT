@@ -1,0 +1,26 @@
+{
+  "call": {
+    "id": "vapi-demo-normal-001",
+    "metadata": {
+      "businessId": "6a214a831bc4a45c991ba6ef"
+    },
+    "customer": {
+      "name": "John Smith",
+      "number": "+15551234567"
+    }
+  },
+  "analysis": {
+    "summary": "Caller has a leak under kitchen sink and wants the next available appointment.",
+    "structuredData": {
+      "callerName": "John Smith",
+      "callerPhone": "+15551234567",
+      "serviceType": "Leak Repair",
+      "intent": "booking",
+      "urgency": "high",
+      "location": "Brooklyn",
+      "preferredTime": "Tomorrow afternoon"
+    }
+  },
+  "transcript": "Caller said there is a leak under the kitchen sink. They want an appointment tomorrow afternoon.",
+  "recordingUrl": "https://example.com/recordings/vapi-demo-normal-001.mp3"
+}
